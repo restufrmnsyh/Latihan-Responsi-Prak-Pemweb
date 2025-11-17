@@ -16,14 +16,13 @@
                 <h2 class="text-primary-emphasis fw-bold">Login</h2>
                 <p class="text-body-secondary">Masukkan Username dan Password</p>
                 <form action="../controller/login_controller.php" method="post">
-                <table class="table">
                     <!-- Username -->
                     <label class="form-label">Username</label>
                     <input type="text" class="form-control mb-3" name="username" placeholder="Username" required>
                     <!-- Password -->
                     <label class="form-label">Password</label>
                     <input type="password" class="form-control mb-3" name="password" placeholder="Password" required>
-                <div class="d-flex gap-3">
+                    <div class="d-flex gap-3">
                     <button type="submit" class="btn btn-dark">Login</button>
                 </div>
                 <p class="text-body-secondary mt-3 mb-0">Belum punya akun? <a href="register.php" class="text-primary-emphasis link-underline link-underline-opacity-0">Daftar di Sini</a></p>

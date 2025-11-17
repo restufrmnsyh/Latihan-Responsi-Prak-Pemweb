@@ -16,7 +16,6 @@
                 <h2 class="text-primary-emphasis fw-bold">Register</h2>
                 <p class="text-body-secondary">Isi Semua Data dengan Benar</p>
                 <form action="../controller/register_controller.php" method="post">
-                <table class="table">
                     <!-- Nama Lengkap -->
                     <label class="form-label">Nama Lengkap</label>
                     <input type="text" class="form-control mb-3" name="fullname" placeholder="Nama Lengkap" required>
@@ -29,7 +28,6 @@
                     <!-- Konfirmasi Password -->
                     <label class="form-label">Konfirmasi Password</label>
                     <input type="password" class="form-control mb-3" name="confirm" placeholder="Konfirmasi Password" required>
-                </table>
                 <div class="d-flex gap-3">
                     <button type="submit" class="btn btn-dark">Register</button>
                     <a href="../index.php" class="btn btn-secondary">Kembali</a>

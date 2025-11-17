@@ -35,7 +35,6 @@
     </nav>
     <div class="container mt-4">
         <form action="create.php" method="post">
-            <table class="table">
                 <!-- Judul -->
                     <label class="form-label">Judul Film</label>
                     <input type="text" class="form-control mb-3" name="judul" required>
@@ -44,8 +43,7 @@
                     <input type="text" class="form-control mb-3" name="sutradara" required>
                 <!-- Harga Tiket -->
                     <label class="form-label">Harga Tiket (Rp)</label>
-                    <input type="number" class="form-control" name="harga_tiket" required>
-            </table>
+                    <input type="number" class="form-control mb-3" name="harga_tiket" required>
             <div class="d-flex gap-3">
                 <button type="submit" class="btn btn-success">Simpan</button>
                 <a href="../index.php" class="btn btn-secondary">Kembali</a>

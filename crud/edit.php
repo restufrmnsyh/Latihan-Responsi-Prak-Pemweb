@@ -58,7 +58,6 @@
     </nav>
     <div class="container mt-4">
         <form action="update.php" method="post">
-            <table class="table">
                 <!-- ID Film-->
                     <label class="form-label">ID Film</label>
                     <input type="text" class="form-control mb-3" value="<?php echo htmlspecialchars($data['id_film'])?>" name="id_film" readonly>
@@ -70,8 +69,7 @@
                     <input type="text" class="form-control mb-3" value="<?php echo htmlspecialchars($data['sutradara']) ?>" name="sutradara" required>
                 <!-- Harga Tiket -->
                     <label class="form-label">Harga Tiket (Rp)</label>
-                    <input type="number" class="form-control" value="<?php echo htmlspecialchars($data['harga_tiket'])?>" name="harga_tiket" required>
-            </table>
+                    <input type="number" class="form-control mb-3" value="<?php echo htmlspecialchars($data['harga_tiket'])?>" name="harga_tiket" required>
             <div class="d-flex gap-3">
                 <button type="submit" class="btn btn-success">Perbarui</button>
                 <a href="../index.php" class="btn btn-secondary">Kembali</a>
