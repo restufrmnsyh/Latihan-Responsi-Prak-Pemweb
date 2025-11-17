@@ -10,7 +10,7 @@
     <div class="container mt-5">
         <div class="row">
             <div class="col-md-6">
-                <img src="../view/film.jpg" alt="film">
+                <img src="../view/film.jpg" class="w-100 h-100 object-fit-cover" alt="film">
             </div>
             <div class="col-md-6">
                 <h2 class="text-primary-emphasis fw-bold">Login</h2>
